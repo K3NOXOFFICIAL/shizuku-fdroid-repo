@@ -66,8 +66,8 @@
     "name": "Agent-VScreen",
     "category": "AI agents",
     "github": "kilolonion/agent-vscreen",
-    "url": "https://github.com/kilolonion/agent-vscreen/blob/main/README.en.md",
-    "description": "Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions `MIT` [(Source code)](https://github.com/kilolonion/agent-vscreen)"
+    "url": "https://github.com/kilolonion/agent-vscreen",
+    "description": "Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions"
   },
   {
     "name": "AndroidHarness",
@@ -128,8 +128,8 @@
   {
     "name": "OpenDroid",
     "category": "AI agents",
-    "github": "yashab-cyber/opendroid",
-    "url": "https://github.com/yashab-cyber/opendroid",
+    "github": "JMAN730/opendroid",
+    "url": "https://github.com/JMAN730/opendroid",
     "description": "Open-source autonomous on-device AI agent that plans and executes multi-step tasks via screen automation"
   },
   {
@@ -208,6 +208,13 @@
     "github": "Benjamin-Wiegand/Flywheel",
     "url": "https://github.com/Benjamin-Wiegand/Flywheel",
     "description": "Free and open source alternative to Android Auto aimed at de-googled phones, compatible with existing headunits; Shizuku is used for app embedding and call-audio capture."
+  },
+  {
+    "name": "Open Headunit",
+    "category": "Android Auto",
+    "github": "andreknieriem/open-headunit",
+    "url": "https://github.com/andreknieriem/open-headunit",
+    "description": "Turn an Android tablet or phone into an Android Auto receiver with wired USB, native wireless and dongle support; optionally uses Shizuku to pause Wi-Fi scans during wireless connections."
   },
   {
     "name": "UnknownAuto",
@@ -392,13 +399,6 @@
     "description": "Privacy-first Tasker-style automation with local if/then rules, multi-action chains, optional Shizuku/root elevated actions, and no cloud."
   },
   {
-    "name": "NexaFlow",
-    "category": "Automation",
-    "github": "Alaa91H/NexaFlow",
-    "url": "https://github.com/Alaa91H/NexaFlow",
-    "description": "Context-aware Android automation engine combining triggers, constraints and actions, with Shizuku execution for privileged device controls."
-  },
-  {
     "name": "Nothing_Modes",
     "category": "Automation",
     "github": "Dvorinka/Nothing_Modes",
@@ -446,20 +446,6 @@
     "github": "Aliucord/Manager",
     "url": "https://github.com/Aliucord/Manager",
     "description": "Discord modding tool"
-  },
-  {
-    "name": "Bluesky Redirect",
-    "category": "Communication",
-    "github": "",
-    "url": "https://apt.izzysoft.de/fdroid/index/apk/io.github.turtlepaw.blueskyredirect",
-    "description": "A simple app for automatically launching Bluesky links in your preferred Bluesky client `MIT` [(Source code)](https://github.com/Turtlepaw/BlueskyRedirect)"
-  },
-  {
-    "name": "CallVault",
-    "category": "Communication",
-    "github": "madkongo/CallVault",
-    "url": "https://github.com/madkongo/CallVault",
-    "description": "Non-root call recorder with on-device transcripts/summaries; self-contained over embedded ADB or via an optional Shizuku backend."
   },
   {
     "name": "cally",
@@ -523,13 +509,6 @@
     "github": "revenge-mod/revenge-manager",
     "url": "https://github.com/revenge-mod/revenge-manager",
     "description": "Discord modding tool. Another continuation of the abandoned Bunny-Manager project"
-  },
-  {
-    "name": "RivoPhoneApp",
-    "category": "Communication",
-    "github": "user-grinch/RivoPhoneApp",
-    "url": "https://github.com/user-grinch/RivoPhoneApp",
-    "description": "Material 3 dialer and contacts app with Shizuku-powered call recording without root"
   },
   {
     "name": "ShizuCallRecorder",
@@ -674,8 +653,8 @@
   {
     "name": "Droidbubble",
     "category": "Customization",
-    "github": "Velocity081/droidbubble",
-    "url": "https://github.com/Velocity081/droidbubble",
+    "github": "Velocity081/droidtools",
+    "url": "https://github.com/Velocity081/droidtools",
     "description": "Interactive Dynamic Island overlay around the camera cutout with media, notifications and charging indicators; Shizuku hides status-bar icons"
   },
   {
@@ -1246,6 +1225,13 @@
     "description": "Open-source Android 15+ workstation with native windows, external displays, desktops and Termux integration via Shizuku"
   },
   {
+    "name": "OneHZ",
+    "category": "Display management",
+    "github": "neveSZ/onehz",
+    "url": "https://github.com/neveSZ/onehz",
+    "description": "Refresh-rate controller for Samsung and Xiaomi/Redmi/POCO displays with reusable multi-tier profiles, per-app rules, per-profile video mode and AOD brightness through Shizuku; no root or accessibility service."
+  },
+  {
     "name": "PortalPad",
     "category": "Display management",
     "github": "Smart-Home-User/PortalPad",
@@ -1351,13 +1337,6 @@
     "description": "An file manager and archive viewer with Android TV support. Supports full file access using Shizuku, if enabled in settings `GPL-3.0` [(Source code)](https://github.com/mlm-games/fluffy)"
   },
   {
-    "name": "Hexora",
-    "category": "File management",
-    "github": "ZENINXOP/Hexora",
-    "url": "https://github.com/ZENINXOP/Hexora",
-    "description": "Dual-pane file manager fork of MP-Manager with archive browsing, built-in editor and APK tools, with Shizuku support for elevated access"
-  },
-  {
     "name": "immich-cloud-media",
     "category": "File management",
     "github": "Dreaming-Codes/immich-cloud-media",
@@ -1437,8 +1416,8 @@
   {
     "name": "UnscopeMyData",
     "category": "File management",
-    "github": "kepatotorica/UnscopeMyData",
-    "url": "https://github.com/kepatotorica/UnscopeMyData",
+    "github": "kiyiyip/UnscopeMyData",
+    "url": "https://github.com/kiyiyip/UnscopeMyData",
     "description": "Moves app data in and out of scoped storage folders using Shizuku for elevated file access."
   },
   {
@@ -1468,13 +1447,6 @@
     "github": "Local1stDotApp/XFiles",
     "url": "https://github.com/Local1stDotApp/XFiles",
     "description": "Offline file manager with root and Shizuku support for full filesystem access"
-  },
-  {
-    "name": "ZenFile",
-    "category": "File management",
-    "github": "l930203811/ZenFile",
-    "url": "https://github.com/l930203811/ZenFile",
-    "description": "NFile fork with built-in remote file server support"
   },
   {
     "name": "ZhuFiler",
@@ -1743,13 +1715,6 @@
     "description": "Download, install and share mods easily"
   },
   {
-    "name": "Discoverium",
-    "category": "Installer & app stores",
-    "github": "cygnusx-1-org/Discoverium",
-    "url": "https://github.com/cygnusx-1-org/Discoverium",
-    "description": "Obtainium fork for discovering and installing apps from source, with Shizuku, Dhizuku and Sui install backends."
-  },
-  {
     "name": "Droid-ify",
     "category": "Installer & app stores",
     "github": "",
@@ -1839,13 +1804,6 @@
     "github": "ImranR98/Obtainium",
     "url": "https://github.com/ImranR98/Obtainium",
     "description": "Get Android App Updates Directly From the Source"
-  },
-  {
-    "name": "Omnify",
-    "category": "Installer & app stores",
-    "github": "Victor-root/Omnify",
-    "url": "https://github.com/Victor-root/Omnify",
-    "description": "F-Droid client fork that also installs apps from external sources, with a Shizuku installer and a Works with Shizuku discovery row."
   },
   {
     "name": "Orion Store",
@@ -2933,13 +2891,6 @@
     "description": "Process observatory using Shizuku for ADB-level CPU, memory, thread, wake lock and per-app battery readings."
   },
   {
-    "name": "ReAppzuku",
-    "category": "Task manager",
-    "github": "gree1d/ReAppzuku",
-    "url": "https://github.com/gree1d/ReAppzuku",
-    "description": "Control and manage background applications. Fork of shappky"
-  },
-  {
     "name": "Recents",
     "category": "Task manager",
     "github": "tymwitko/Recents",
@@ -3052,6 +3003,13 @@
     "description": "Pixel 11 HiLight LED controller for custom notification and status light effects"
   },
   {
+    "name": "Pixel IMS (bkaganovich-stack's fork)",
+    "category": "Vendor-specific",
+    "github": "bkaganovich-stack/pixel-volte-patch",
+    "url": "https://github.com/bkaganovich-stack/pixel-volte-patch/blob/main/README.en.md",
+    "description": "pixel-volte-patch fork with full Android 17 support: enables VoLTE/VoWiFi via Shizuku, keeps VoLTE on across reboots and re-applies saved settings after updates and carrier config resets; JSON export/import and NSA 5G diagnostics"
+  },
+  {
     "name": "Pixel-IMS-5G",
     "category": "Vendor-specific",
     "github": "barrylk/Pixel-IMS-5G",
@@ -3159,8 +3117,8 @@
   {
     "name": "SamsungRegionOverride",
     "category": "Vendor-specific",
-    "github": "Ritel-T/SamsungRegionOverride",
-    "url": "https://github.com/Ritel-T/SamsungRegionOverride",
+    "github": "RitelDevs/SamsungRegionOverride",
+    "url": "https://github.com/RitelDevs/SamsungRegionOverride",
     "description": "Temporarily change the SIM region seen by Galaxy Store and other region-locked apps, no root, one-tap restore"
   },
   {
@@ -3304,13 +3262,6 @@
     "description": "SoC tuner, monitor and benchmark suite for Android gaming handhelds with goal-seeking governor and live HUD."
   },
   {
-    "name": "DiAuto",
-    "category": "Vendor-specific",
-    "github": "shihabal3amri/DiAuto",
-    "url": "https://github.com/shihabal3amri/DiAuto",
-    "description": "Wireless and USB Android Auto receiver for BYD DiLink head units; runs entirely on the car display and uses Shizuku or root for privileged setup. No phone companion app or dongle."
-  },
-  {
     "name": "Evolve_Launcher_v2",
     "category": "Vendor-specific",
     "github": "JarJarBlinkz/Evolve_Launcher_v2",
@@ -3437,13 +3388,6 @@
     "description": "A mod for the Discord Android App"
   },
   {
-    "name": "Sui",
-    "category": "Discovered via GitHub search",
-    "github": "RikkaApps/Sui",
-    "url": "https://github.com/RikkaApps/Sui",
-    "description": "Modern super user interface implementation on Android."
-  },
-  {
     "name": "NeriPlayer",
     "category": "Discovered via GitHub search",
     "github": "cwuom/NeriPlayer",
@@ -3451,11 +3395,11 @@
     "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵"
   },
   {
-    "name": "open-headunit",
+    "name": "Sui",
     "category": "Discovered via GitHub search",
-    "github": "andreknieriem/open-headunit",
-    "url": "https://github.com/andreknieriem/open-headunit",
-    "description": "Headunit App for displaying Android Auto"
+    "github": "RikkaApps/Sui",
+    "url": "https://github.com/RikkaApps/Sui",
+    "description": "Modern super user interface implementation on Android."
   },
   {
     "name": "LADB",
@@ -3505,5 +3449,12 @@
     "github": "bszapp/android-wifi-pojie",
     "url": "https://github.com/bszapp/android-wifi-pojie",
     "description": "Android使用密码本暴力破解wifi密码工具"
+  },
+  {
+    "name": "Jiumi",
+    "category": "Discovered via GitHub search",
+    "github": "ybblab/Jiumi",
+    "url": "https://github.com/ybblab/Jiumi",
+    "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required."
   }
 ]

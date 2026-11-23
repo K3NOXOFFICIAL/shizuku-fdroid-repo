@@ -1,6 +1,6 @@
-# Shizuku Apps Catalog (501 apps)
+# Shizuku Apps Catalog (494 apps)
 
-Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) on 2026-11-16. Sorted by category.
+Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) on 2026-11-23. Sorted by category.
 
 ## Shizuku implementations
 
@@ -16,7 +16,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 ## AI agents
 
 - [Aether](https://github.com/Zhou-Shilin/Aether) — Localized, extensible general-purpose AI agent for Android, iOS and macOS, with optional Shizuku and Termux integration for direct device control.
-- [Agent-VScreen](https://github.com/kilolonion/agent-vscreen/blob/main/README.en.md) — Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions `MIT` [(Source code)](https://github.com/kilolonion/agent-vscreen)
+- [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) — Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions
 - [AndroidHarness](https://github.com/Sanuu7/AndroidHarness) — On-device coding agent that routes privileged commands through a Shizuku shell UID, with a Termux-prefixed Linux toolchain as fallback.
 - [AutoXiao'er](https://github.com/Joy-word/AutoXiaoer) — On-device AI agent that visually operates Android apps, with scheduled, notification, and ClawBot task triggers. Supports both Shizuku and accessibility-based control.
 - [ClawGUI](https://github.com/ZJU-REAL/ClawGUI) — On-device GUI-agent runner deploying the full ClawGUI brain stack on one phone controlled via Shizuku.
@@ -25,7 +25,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [OmniBot](https://github.com/omnimind-ai/OmniBot) — On-device AI agent with terminal, web browsing, device control, and system integration
 - [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android/blob/main/README_EN.md) — Automates actions on your device using the AutoGLM vision language model
 - [OpenCyvis](https://github.com/opencyvis/opencyvis-phone) — Open-source AI phone that sees your screen and operates apps from natural language tasks, works in the background
-- [OpenDroid](https://github.com/yashab-cyber/opendroid) — Open-source autonomous on-device AI agent that plans and executes multi-step tasks via screen automation
+- [OpenDroid](https://github.com/JMAN730/opendroid) — Open-source autonomous on-device AI agent that plans and executes multi-step tasks via screen automation
 - [OpenMinis](https://github.com/OpenMinis/OpenMinis) — AI-powered agent with Linux shell, browser automation, and system control via Shizuku
 - [Operit AI](https://github.com/AAswordman/Operit) — The most powerful AI agent and AI chat software on Android. Can run commands using Shizuku
 - [rish-mcp](https://github.com/turin-dev/rish-mcp) — Exposes an Android device's Shizuku shell to AIs as an MCP `run_shell` tool over an outbound WebSocket relay — run shell commands from Claude or any MCP client with no VPN, ADB, or sshd
@@ -40,6 +40,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 
 - [AARE](https://github.com/prototux/AARE) — Open-source phone-side Android Auto reimplementation with navigation, media and messaging; Shizuku routes car audio without root
 - [Flywheel](https://github.com/Benjamin-Wiegand/Flywheel) — Free and open source alternative to Android Auto aimed at de-googled phones, compatible with existing headunits; Shizuku is used for app embedding and call-audio capture.
+- [Open Headunit](https://github.com/andreknieriem/open-headunit) — Turn an Android tablet or phone into an Android Auto receiver with wired USB, native wireless and dongle support; optionally uses Shizuku to pause Wi-Fi scans during wireless connections.
 - [UnknownAuto](https://github.com/GitMag/UnknownAuto) — Sideload and install Android Auto apps from unknown sources on-device, marking installs as Play-sourced via Shizuku
 
 ## Android TV
@@ -75,7 +76,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [flowpilot](https://github.com/emi-ran/flowpilot) — Privacy-first offline automation engine running privileged system actions such as mobile data, airplane mode and dark theme through Shizuku.
 - [IMD](https://github.com/soul-99/SU_IMD)
 - [Latch](https://github.com/wized2/Latch) — Privacy-first Tasker-style automation with local if/then rules, multi-action chains, optional Shizuku/root elevated actions, and no cloud.
-- [NexaFlow](https://github.com/Alaa91H/NexaFlow) — Context-aware Android automation engine combining triggers, constraints and actions, with Shizuku execution for privileged device controls.
 - [Nothing_Modes](https://github.com/Dvorinka/Nothing_Modes) — Automation app for Nothing phones (modes, routines, Glyph) that also runs on other Android devices with optional Shizuku
 - [OpenTasker](https://github.com/SysAdminDoc/OpenTasker) — Local-first, open-source Tasker alternative with readable rules and honest permission gates; privileged actions run through a Shizuku AIDL user service.
 - [PhoneProfilesPlus](https://github.com/henrichg/PhoneProfilesPlus) — Allows automatic or one-click configuration of your device for specific life situations
@@ -86,8 +86,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 ## Communication
 
 - [Aliucord-Manager](https://github.com/Aliucord/Manager) — Discord modding tool
-- [Bluesky Redirect](https://apt.izzysoft.de/fdroid/index/apk/io.github.turtlepaw.blueskyredirect) — A simple app for automatically launching Bluesky links in your preferred Bluesky client `MIT` [(Source code)](https://github.com/Turtlepaw/BlueskyRedirect)
-- [CallVault](https://github.com/madkongo/CallVault) — Non-root call recorder with on-device transcripts/summaries; self-contained over embedded ADB or via an optional Shizuku backend.
 - [cally](https://github.com/LyoSU/cally) — Call recorder for stock Pixel 6+ devices that captures both call directions via a Shizuku shell-UID audio service, without root or unlocked bootloader.
 - [CatShare](https://f-droid.org/packages/moe.reimu.catshare/) — Send and receive files over Bluetooth `MIT` [(Source code)](https://github.com/kmod-midori/CatShare)
 - [ClipShare](https://clipshare.coclyun.top/) — Cross-platform clipboard sync for text, images, files and SMS; Shizuku keeps the Android clipboard listener running. `GPL-3.0` [(Source code)](https://github.com/aa2013/ClipShare/blob/master/README_EN.md)
@@ -97,7 +95,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Lemmy Redirect](https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.lemmyredirect) — A simple app for automatically launching Lemmy links in your preferred Lemmy client. `MIT` [(Source code)](https://github.com/zacharee/MastodonRedirect)
 - [Mastodon Redirect](https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.mastodonredirect) — A simple app for automatically launching fediverse links in your preferred Mastodon client. `MIT` [(Source code)](https://github.com/zacharee/MastodonRedirect)
 - [revenge-manager](https://github.com/revenge-mod/revenge-manager) — Discord modding tool. Another continuation of the abandoned Bunny-Manager project
-- [RivoPhoneApp](https://github.com/user-grinch/RivoPhoneApp) — Material 3 dialer and contacts app with Shizuku-powered call recording without root
 - [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder)
 - [TxtNet-Browser](https://github.com/lukeaschenbrenner/TxtNet-Browser) — An app that lets you browse the web over SMS
 
@@ -121,7 +118,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Dawn-Desktop-Addons](https://github.com/Dawncraft/Dawn-Desktop-Addons) — Some Android app widgets and live wallpapers
 - [DevBay-Launcher](https://github.com/Zoder-Studio/DevBay-Launcher) — Developer-focused launcher with debug app sections, folders, gestures and Quick toggle chips for developer options, animations, fonts and wireless ADB via Shizuku.
 - [Dragon-Launcher](https://f-droid.org/packages/org.elnix.dragonlauncher/)
-- [Droidbubble](https://github.com/Velocity081/droidbubble) — Interactive Dynamic Island overlay around the camera cutout with media, notifications and charging indicators; Shizuku hides status-bar icons
+- [Droidbubble](https://github.com/Velocity081/droidtools) — Interactive Dynamic Island overlay around the camera cutout with media, notifications and charging indicators; Shizuku hides status-bar icons
 - [DroidOS](https://github.com/Katsuyamaki/DroidOS)
 - [duo-open](https://github.com/marcoazeem/duo-open) — System-wide iPhone-Duo frosted-glass fold effect for book-style foldables, driven by the real hinge angle as an accessibility overlay or live wallpaper, with optional Shizuku.
 - [DuoFold-Android](https://github.com/jcx396905-gif/DuoFold-Android) — System-wide iPhone Duo-style fold illusion that reprojects the whole screen from device motion with OpenGL ES, powered by Shizuku.
@@ -212,6 +209,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [GrayPause](https://f-droid.org/packages/com.lpw.graypause/) — Keeps your phone in grayscale and runs self-ending color breaks on a timer, with a Quick Settings tile, launcher shortcuts, countdown notifications and per-app color exceptions `GPL-3.0` [(Source code)](https://metaheavens.de/forgejo/metaheavens/graypause)
 - [Grayscaler](https://github.com/C10udburst/Grayscaler) — Keep your phone mostly monochrome, but allow apps like camera to be in color
 - [magicdesk](https://github.com/mekhontsev/magicdesk) — Open-source Android 15+ workstation with native windows, external displays, desktops and Termux integration via Shizuku
+- [OneHZ](https://github.com/neveSZ/onehz) — Refresh-rate controller for Samsung and Xiaomi/Redmi/POCO displays with reusable multi-tier profiles, per-app rules, per-profile video mode and AOD brightness through Shizuku; no root or accessibility service.
 - [PortalPad](https://github.com/Smart-Home-User/PortalPad) — Turns your phone into a trackpad, air mouse, and remote for external displays like AR glasses, monitors, and TVs
 - [SecondScreen](https://play.google.com/store/apps/details?id=com.farmerbb.secondscreen.free) — Better screen mirroring for Android devices `Apache-2.0` [(Source code)](https://github.com/farmerbb/SecondScreen)
 - [Tideo Auto Brightness](https://github.com/faded-penguin021/Tideo-Auto-Brightness) — Glass-box adaptive-brightness replacement with explainable decisions and circadian support.
@@ -233,7 +231,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Continuum Explorer (Memories)](https://github.com/johakovi/Continuum-Explorer-Memories) — Desktop-class multimedia file manager for DeX, tablets and phones with media/PDF viewers, archives, network storage and game saves, using Shizuku for privileged file access.
 - [FileExplorer](https://github.com/SysAdminDoc/FileExplorer) — File manager for local, root, archives, network shares, cloud, vaults and storage analysis
 - [fluffy](https://apt.izzysoft.de/fdroid/index/apk/app.fluffy) — An file manager and archive viewer with Android TV support. Supports full file access using Shizuku, if enabled in settings `GPL-3.0` [(Source code)](https://github.com/mlm-games/fluffy)
-- [Hexora](https://github.com/ZENINXOP/Hexora) — Dual-pane file manager fork of MP-Manager with archive browsing, built-in editor and APK tools, with Shizuku support for elevated access
 - [immich-cloud-media](https://github.com/Dreaming-Codes/immich-cloud-media) — Cloud media provider that surfaces a self-hosted Immich library in Android's system photo picker, configured via Shizuku or ADB.
 - [KArchiver](https://github.com/sysrv64/KArchiver) — Android file manager built around archives: browse storage, open and edit ZIP/TAR/7Z in place, search inside files and archives, with an optional Shizuku or root engine for restricted paths
 - [MaterialFiles](https://github.com/zhanghai/MaterialFiles)
@@ -245,12 +242,11 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [SDMaid-SE](https://play.google.com/store/apps/details?id=eu.darken.sdmse)
 - [sync-to-android-data](https://github.com/kamren-zirger/sync-to-android-data) — Syncs files in and out of restricted Android/data folders when target apps open or close
 - [twig](https://github.com/dev2ex/twig) — Size-first dual-pane file manager (~7MB) for local, archives, FTP/SFTP/SMB/WebDAV/S3/restic/Jellyfin
-- [UnscopeMyData](https://github.com/kepatotorica/UnscopeMyData) — Moves app data in and out of scoped storage folders using Shizuku for elevated file access.
+- [UnscopeMyData](https://github.com/kiyiyip/UnscopeMyData) — Moves app data in and out of scoped storage folders using Shizuku for elevated file access.
 - [Voyager](https://github.com/AlanHuang99/Voyager) — Material Design 3 file browser for local storage, SFTP, FTP, SMB and WebDAV with an optional Shizuku session
 - [XArchiver](https://github.com/Xtra-Manager-Software/XArchiver) — File manager with built-in archive support
 - [XClean](https://github.com/utopiafar/XClean) — Rule-based cleaner with Normal, Shizuku and Root engines for clearing app junk.
 - [XFiles](https://github.com/Local1stDotApp/XFiles) — Offline file manager with root and Shizuku support for full filesystem access
-- [ZenFile](https://github.com/l930203811/ZenFile) — NFile fork with built-in remote file server support
 - [ZhuFiler](https://github.com/Artzhu86/ZhuFiler) — Open-source Material You file manager with archive, editor, media playback, APK handling and Shizuku-backed privileged access.
 
 ## Games
@@ -298,7 +294,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [AuroraDroid](https://f-droid.org/packages/com.aurora.adroid/) — FOSS F-Droid client with silent installs via Shizuku/root and automatic updates `GPL-3.0` [(Source code)](https://gitlab.com/AuroraOSS/auroradroid)
 - [AuroraStore](https://f-droid.org/packages/com.aurora.store/) — An open-source alternative to Google Play Store with privacy and modern design `GPL-3.0` [(Source code)](https://gitlab.com/AuroraOSS/AuroraStore)
 - [BHub](https://github.com/B1ays/BHub) — Download, install and share mods easily
-- [Discoverium](https://github.com/cygnusx-1-org/Discoverium) — Obtainium fork for discovering and installing apps from source, with Shizuku, Dhizuku and Sui install backends.
 - [Droid-ify](https://f-droid.org/packages/com.looker.droidify/) — Material F-Droid client `GPL-3.0` [(Source code)](https://github.com/Droid-ify/client)
 - [ffupdater](https://f-droid.org/packages/de.marmaro.krt.ffupdater/) — FFUpdater: Updater for privacy-friendly browser `GPL-3.0` [(Source code)](https://github.com/Tobi823/ffupdater)
 - [florid](https://github.com/Nandanrmenon/florid) — Material3 F‑Droid Client
@@ -312,7 +307,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [multistore](https://github.com/FedeFluork/multistore) — Aggregates third-party app stores into one catalogue to search, compare, download, and update APKs
 - [Neo-Store](https://f-droid.org/packages/com.machiav3lli.fdroid/) — An F-Droid client with modern UI and an arsenal of extra features `GPL-3.0` [(Source code)](https://github.com/NeoApplications/Neo-Store)
 - [Obtainium](https://github.com/ImranR98/Obtainium) — Get Android App Updates Directly From the Source
-- [Omnify](https://github.com/Victor-root/Omnify) — F-Droid client fork that also installs apps from external sources, with a Shizuku installer and a Works with Shizuku discovery row.
 - [Orion Store](https://github.com/RookieEnough/Orion-Store) — App store for modded apps
 - [PI](https://github.com/SanmerApps/PI) — Package installer that allows overwriting the package requester and executor
 - [SAI](https://f-droid.org/packages/com.aefyr.sai.fdroid/) — Android split APKs installer `GPL-3.0` [(Source code)](https://github.com/Aefyr/SAI)
@@ -495,7 +489,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Pensum](https://github.com/troikoss/Pensum)
 - [Pulse](https://github.com/xUmutKx/Pulse) — All-in-one toolbox built around a live task manager: CPU, memory, storage, network and temperature graphs, plus file explorer, silent installer, debloater, widgets and terminal
 - [ProcessLens](https://github.com/Dreamucxe/ProcessLens) — Process observatory using Shizuku for ADB-level CPU, memory, thread, wake lock and per-app battery readings.
-- [ReAppzuku](https://github.com/gree1d/ReAppzuku) — Control and manage background applications. Fork of shappky
 - [Recents](https://github.com/tymwitko/Recents) — Launcher-agnostic replacement for the system Recents menu, with app-kill support via Shizuku
 - [Running Services Monitor](https://play.google.com/store/apps/details?id=me.biplobsd.rsm) — Monitor running services on your Android device `MIT` [(Source code)](https://github.com/biplobsd/running_services_monitor)
 - [RvSystem Monitor](https://github.com/Rve27/RvSystem-Monitor) — High-performance system monitor (Compose + Rust) with Shizuku-fed CPU and hardware insights
@@ -518,6 +511,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Always On Display](https://f-droid.org/packages/org.alberto97.aodtoggle/) — Toggle Always on Display from the quick settings panel `MIT` [(Source code)](https://github.com/Alberto97/AlwaysOnDisplayToggle)
 - [carrier-ims-for-pixel](https://github.com/ryfineZ/carrier-ims-for-pixel) — Maintained Pixel IMS toolkit: tune VoLTE/VoWiFi/VoNR, 5G display and carrier config via Shizuku
 - [hilight-studio](https://github.com/DhananjayBhosale/hilight-studio) — Pixel 11 HiLight LED controller for custom notification and status light effects
+- [Pixel IMS (bkaganovich-stack's fork)](https://github.com/bkaganovich-stack/pixel-volte-patch/blob/main/README.en.md) — pixel-volte-patch fork with full Android 17 support: enables VoLTE/VoWiFi via Shizuku, keeps VoLTE on across reboots and re-applies saved settings after updates and carrier config resets; JSON export/import and NSA 5G diagnostics
 - [Pixel-IMS-5G](https://github.com/barrylk/Pixel-IMS-5G) — Enable 5G standalone (5G SA) and VoNR on Google Pixel devices
 - [pixel-volte-patch](https://github.com/kyujin-cho/pixel-volte-patch/blob/main/README.en.md) — Enable VoLTE on Pixel 6 & 7 with LG U+
 - [PixelCarrierSettings](https://github.com/iKirby/PixelCarrierSettings) — Enable VoLTE for carriers in unsupported regions on Pixel devices
@@ -533,7 +527,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [galaxy-auto-brightness-offset](https://github.com/fullmetalsonic/galaxy-auto-brightness-offset) — Samsung Galaxy adaptive-brightness offset for screens that feel too dark or too bright, including under privacy films: applies a fixed correction to the auto-brightness curve via Shizuku.
 - [pearity](https://github.com/thejaustin/pearity) — Matches Samsung One UI system settings to iOS defaults one toggle at a time (three-state Android/Custom/iOS), writing secure settings via Shizuku or root.
 - [Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
-- [SamsungRegionOverride](https://github.com/Ritel-T/SamsungRegionOverride) — Temporarily change the SIM region seen by Galaxy Store and other region-locked apps, no root, one-tap restore
+- [SamsungRegionOverride](https://github.com/RitelDevs/SamsungRegionOverride) — Temporarily change the SIM region seen by Galaxy Store and other region-locked apps, no root, one-tap restore
 - [SBatteryTweaks](https://github.com/pascua28/SBatteryTweaks) — Enable or disable fast charging mode on Samsung devices when the battery temperature reaches a certain point
 - [ShutterMute](https://github.com/ajebulon/ShutterMute) — Disable the forced camera shutter sounds on Samsung devices that have their CSC set to certain countries with this restriction
 - [SMTShell](https://github.com/BLuFeNiX/SMTShell) — Privilege escalation exploit [(CVE-2019-16253)](https://nvd.nist.gov/vuln/detail/cve-2019-16253) to system user access (UID 1000) on non-rooted devices running up to OneUI 5. Uses Shizuku for automation
@@ -554,7 +548,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Recording-Light-Control](https://github.com/Farpathan/Recording-Light-Control) — Recording Light Control gives precise control over the Nothing Phone (3)'s recording light
 - [BooxUltimatum](https://github.com/huuunleashed/BooxUltimatum) — Open-source suite for BOOX E Ink tablets: high-contrast home, sleep screens, instant pen ink, battery log and reversible tweaks, using Shizuku for privileged tweak tiers.
 - [Calibrate-SoC](https://github.com/mayusi/Calibrate-SoC) — SoC tuner, monitor and benchmark suite for Android gaming handhelds with goal-seeking governor and live HUD.
-- [DiAuto](https://github.com/shihabal3amri/DiAuto) — Wireless and USB Android Auto receiver for BYD DiLink head units; runs entirely on the car display and uses Shizuku or root for privileged setup. No phone companion app or dongle.
 - [Evolve_Launcher_v2](https://github.com/JarJarBlinkz/Evolve_Launcher_v2) — Customizable home launcher for Meta Quest headsets with app organization, playtime tracking and Shizuku-powered clear data/cache actions.
 - [flipx](https://github.com/jlgrimes/flipx) — Routes the home button to different launchers based on Anbernic RG Rotate hinge state
 - [InkPalm+](https://github.com/rn-os/inkpalm-plus) — Side panel of recent apps plus per-app e-ink tuning, fonts and touch-button remapping for the Moaan InkPalm Plus; Shizuku covers whitelist and animation toggles
@@ -576,9 +569,8 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) — Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides
 - [oh-my-foss-android](https://github.com/xlucn/oh-my-foss-android) — 个人收集的实用、良心开源安卓软件
 - [Aliucord](https://github.com/Aliucord/Aliucord) — A mod for the Discord Android App
-- [Sui](https://github.com/RikkaApps/Sui) — Modern super user interface implementation on Android.
 - [NeriPlayer](https://github.com/cwuom/NeriPlayer) — A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵
-- [open-headunit](https://github.com/andreknieriem/open-headunit) — Headunit App for displaying Android Auto
+- [Sui](https://github.com/RikkaApps/Sui) — Modern super user interface implementation on Android.
 - [LADB](https://github.com/tytydraco/LADB) — A local ADB shell for Android!
 - [Inure](https://github.com/Hamza417/Inure) — An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build.
 - [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) — A curated list of FOSS Android TV apps
@@ -586,3 +578,4 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [AxManager](https://github.com/fahrez182/AxManager) — AxManager is an Android application designed to provide deeper control over apps and the system.
 - [curbox-android](https://github.com/curbox-app/curbox-android) — Free Open Source App & Website Blocker
 - [android-wifi-pojie](https://github.com/bszapp/android-wifi-pojie) — Android使用密码本暴力破解wifi密码工具
+- [Jiumi](https://github.com/ybblab/Jiumi) — 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
