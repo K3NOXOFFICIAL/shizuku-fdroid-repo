@@ -1,6 +1,6 @@
-# Shizuku Apps Catalog (494 apps)
+# Shizuku Apps Catalog (500 apps)
 
-Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) on 2026-11-23. Sorted by category.
+Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) on 2026-11-30. Sorted by category.
 
 ## Shizuku implementations
 
@@ -16,7 +16,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 ## AI agents
 
 - [Aether](https://github.com/Zhou-Shilin/Aether) — Localized, extensible general-purpose AI agent for Android, iOS and macOS, with optional Shizuku and Termux integration for direct device control.
-- [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) — Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions
+- [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) — Gives any AI agent, on the phone, a computer or the cloud, its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-agent permissions
 - [AndroidHarness](https://github.com/Sanuu7/AndroidHarness) — On-device coding agent that routes privileged commands through a Shizuku shell UID, with a Termux-prefixed Linux toolchain as fallback.
 - [AutoXiao'er](https://github.com/Joy-word/AutoXiaoer) — On-device AI agent that visually operates Android apps, with scheduled, notification, and ClawBot task triggers. Supports both Shizuku and accessibility-based control.
 - [ClawGUI](https://github.com/ZJU-REAL/ClawGUI) — On-device GUI-agent runner deploying the full ClawGUI brain stack on one phone controlled via Shizuku.
@@ -57,6 +57,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [android-realtime-voice-isolation](https://github.com/sk2andy/android-realtime-voice-isolation) — On-device real-time voice isolation using Shizuku, GTCRN, and ONNX Runtime
 - [Castix](https://github.com/elhizazi1/Castix) — Manages background playback restrictions and adds an AMOLED black-screen clock, with Shizuku, Dhizuku, root, LSPosed or accessibility backends.
 - [centuryplay](https://github.com/g8row/centuryplay) — Streams Android system audio to AirPlay 1/2 speakers; optional Shizuku mode provides silent-phone capture via AudioPolicy loopback and removes capture prompts.
+- [Echora](https://github.com/ilbebino08/Echora) — Android audio dashcam that uses Shizuku to keep a rolling audio buffer and export recent audio as WAV. Root mode recommended.
 - [finevolume](https://github.com/broknhrt2562/finevolume) — Pixel-style volume panel with 120-step precision plus per-app and per-stream volume control, using a Shizuku high-precision audio proxy.
 - [MicUp](https://github.com/papergray/MicUp)
 - [Mixer (1)](https://github.com/farizanjum/mixer-1) — Per-app volume overlay intercepting hardware keys
@@ -77,7 +78,6 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [IMD](https://github.com/soul-99/SU_IMD)
 - [Latch](https://github.com/wized2/Latch) — Privacy-first Tasker-style automation with local if/then rules, multi-action chains, optional Shizuku/root elevated actions, and no cloud.
 - [Nothing_Modes](https://github.com/Dvorinka/Nothing_Modes) — Automation app for Nothing phones (modes, routines, Glyph) that also runs on other Android devices with optional Shizuku
-- [OpenTasker](https://github.com/SysAdminDoc/OpenTasker) — Local-first, open-source Tasker alternative with readable rules and honest permission gates; privileged actions run through a Shizuku AIDL user service.
 - [PhoneProfilesPlus](https://github.com/henrichg/PhoneProfilesPlus) — Allows automatic or one-click configuration of your device for specific life situations
 - [Service-Keeper](https://github.com/sklndev/Service-Keeper) — Watches background, accessibility and notification-listener services and auto-restarts ones the system kills.
 - [Tasker Settings](https://github.com/joaomgcd/TaskerSettings) — Helper app for Tasker
@@ -97,6 +97,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [revenge-manager](https://github.com/revenge-mod/revenge-manager) — Discord modding tool. Another continuation of the abandoned Bunny-Manager project
 - [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder)
 - [TxtNet-Browser](https://github.com/lukeaschenbrenner/TxtNet-Browser) — An app that lets you browse the web over SMS
+- [Voice SIP Agent](https://github.com/sparkcyf/android-voice-sip-agent) — Turns an Android phone into a cellular-to-SIP gateway: bridges incoming and outgoing calls and their audio to a SIP account or PBX through Shizuku, without root
 
 ## Customization
 
@@ -257,6 +258,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [BDroid_X](https://github.com/Ark-Repoleved/BDroid_X) — Browndust II Mod manager
 - [Cinderbox-Companion](https://github.com/ObfuscatedVoid/Cinderbox-Companion) — Companion app for Stardew Valley on Android with Steam Cloud save sync, game file download, and SMAPI mod management
 - [CloudSync-Mobile](https://github.com/StardewValleyMods/CloudSync-Mobile) — An app that allows you to sync your Stardew Valley saves across multiple devices
+- [FramePulse](https://github.com/hinaaaq/FramePulse) — Non-root real-time FPS monitor, floating HUD, and benchmark recorder using Shizuku.
 - [lac-tool](https://github.com/aliernfrog/lac-tool) — Manage maps, wallpapers, and screenshots for the game 'Los Angeles Crimes'
 - [linkura-localify](https://github.com/ChocoLZS/linkura-localify) — Localization plugin for Link! Like! LoveLive! that translates game text via LLM
 - [LOModInstaller](https://github.com/anyabot/LOModInstaller) — Mod manager for the game 'Last Origin'
@@ -267,6 +269,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [pf-tool](https://github.com/aliernfrog/pf-tool) — Easily import and share Polyfield maps
 - [pogoplusle](https://github.com/Mygod/pogoplusle) — Skip the pairing dialog when connecting a Pokémon GO Plus
 - [ShinGen](https://github.com/Shio2077/ShinGen#genshin-impact-auto-conversation-clicker-on-android) — Genshin Impact Auto-Conversation Clicker
+- [SolarLanDroid](https://github.com/Team-SolarEngine/solarlandroid) — FNF mod launcher for Android based on Solar Launcher. Manage mods, GameBanana deeplinks, and Material You UI; uses Shizuku for file access on Android 11+.
 - [stalker](https://github.com/onerdna/stalker) — Save data viewer & editor for Shadow Fight 2
 - [SwiftSense](https://github.com/itsmelissadev/SwiftSense) — Gaming tuner that uses Shizuku to freeze background apps, disable packages and raise sensor sampling rates.
 - [translatefgo](https://github.com/rayshift/translatefgo) — Fate/Grand Order game translation project
@@ -310,6 +313,7 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Orion Store](https://github.com/RookieEnough/Orion-Store) — App store for modded apps
 - [PI](https://github.com/SanmerApps/PI) — Package installer that allows overwriting the package requester and executor
 - [SAI](https://f-droid.org/packages/com.aefyr.sai.fdroid/) — Android split APKs installer `GPL-3.0` [(Source code)](https://github.com/Aefyr/SAI)
+- [Shell Installer](https://github.com/MoshEZeeD/Sh311Installer) — Install APKs and split bundles with shell privileges via Shizuku, on-device Wireless ADB or root; installer-identity spoofing, security scan and ad neuter
 - [ShizuCoreFetch](https://github.com/elhizazi1/ShizuCoreFetch) — Shizuku-powered app manager with silent installs, updates, and batch operations
 - [Shizuku Package Installer](https://github.com/vvb2060/PackageInstaller) — A lightweight app installer replacement with split APK support
 - [ShizuStore](https://github.com/timschneeb/ShizuStore)
@@ -397,12 +401,14 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Battery](https://github.com/zhyang18/Battery/blob/main/README_EN.md) — Battery health and hardware analysis; Shizuku provides the elevated shell for deep battery parameter reads.
 - [Battery-Monitor](https://github.com/tswistak/Battery-Monitor) — Track and log battery capacity and parameters over time using Shizuku
 - [battery-stats-changer](https://github.com/superisuer/battery-stats-changer) — Open source app to visually change battery data via Shizuku
+- [BatteryWatch](https://github.com/FoxSoftware-code/BatteryWatch) — Shows what drains your battery from batterystats, monitors charging (rate, capacity, overheating) and applies reversible fixes; with Shizuku it restricts and force-stops apps directly. No internet permission.
 - [DozeTap](https://github.com/dhruvanbhalara/DozeTap) — Screen timeout presets that grant WRITE_SECURE_SETTINGS in one tap through Shizuku.
 - [EnforceDoze](https://f-droid.org/packages/com.akylas.enforcedoze/)
 - [NoMoreBackground](https://f-droid.org/packages/com.adilhanney.no_more_background/)
 - [PULSE // BATTERY](https://github.com/privshell/pulse-battery) — Overnight per-app alarm-wakeup report with verified one-tap standby restrict and revert, plus wake lock and alarm diagnostics, Doze controls and APK backup
 - [RebootNya](https://github.com/daisukiKaffuChino/RebootNya) — Advanced reboot menu with Shizuku support
 - [ScreenOff](https://github.com/WuDi-ZhanShen/ScreenOff) — Turn off your Android's screen without entering standby/sleep mode
+- [ShizuPulse](https://github.com/aianime0012-coder/shizupulse) — Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls.
 - [sleep-timer](https://github.com/Xitee1/sleep-timer) — Sleep timer that can pause media, and turn off WIFI/Bluetooth/Display
 - [Stop](https://github.com/burakgon/stop) — Background app blocker that force-stops selected apps after you leave them via Shizuku, with new-install prompts and Play-safe updates
 - [USB PD Bypass](https://github.com/ONDER1E/usbpdbs) — Toggles USB PD battery-bypass mode at charge thresholds via Shizuku with self-healing recovery.
@@ -573,9 +579,9 @@ Auto-generated from [timschneeb/awesome-shizuku](https://github.com/timschneeb/a
 - [Sui](https://github.com/RikkaApps/Sui) — Modern super user interface implementation on Android.
 - [LADB](https://github.com/tytydraco/LADB) — A local ADB shell for Android!
 - [Inure](https://github.com/Hamza417/Inure) — An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build.
+- [Jiumi](https://github.com/ybblab/Jiumi) — 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
 - [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) — A curated list of FOSS Android TV apps
 - [uTag](https://github.com/KieronQuinn/uTag) — Use Samsung Galaxy SmartTags on any Android device
-- [AxManager](https://github.com/fahrez182/AxManager) — AxManager is an Android application designed to provide deeper control over apps and the system.
 - [curbox-android](https://github.com/curbox-app/curbox-android) — Free Open Source App & Website Blocker
+- [AxManager](https://github.com/fahrez182/AxManager) — AxManager is an Android application designed to provide deeper control over apps and the system.
 - [android-wifi-pojie](https://github.com/bszapp/android-wifi-pojie) — Android使用密码本暴力破解wifi密码工具
-- [Jiumi](https://github.com/ybblab/Jiumi) — 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.

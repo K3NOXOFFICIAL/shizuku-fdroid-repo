@@ -67,7 +67,7 @@
     "category": "AI agents",
     "github": "kilolonion/agent-vscreen",
     "url": "https://github.com/kilolonion/agent-vscreen",
-    "description": "Gives any on-phone AI agent its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-app restrictions"
+    "description": "Gives any AI agent, on the phone, a computer or the cloud, its own background virtual display to launch and drive apps over CLI, MCP or HTTP, with on-device OCR, a take-over floating window and per-agent permissions"
   },
   {
     "name": "AndroidHarness",
@@ -287,6 +287,13 @@
     "description": "Streams Android system audio to AirPlay 1/2 speakers; optional Shizuku mode provides silent-phone capture via AudioPolicy loopback and removes capture prompts."
   },
   {
+    "name": "Echora",
+    "category": "Audio",
+    "github": "ilbebino08/Echora",
+    "url": "https://github.com/ilbebino08/Echora",
+    "description": "Android audio dashcam that uses Shizuku to keep a rolling audio buffer and export recent audio as WAV. Root mode recommended."
+  },
+  {
     "name": "finevolume",
     "category": "Audio",
     "github": "broknhrt2562/finevolume",
@@ -406,13 +413,6 @@
     "description": "Automation app for Nothing phones (modes, routines, Glyph) that also runs on other Android devices with optional Shizuku"
   },
   {
-    "name": "OpenTasker",
-    "category": "Automation",
-    "github": "SysAdminDoc/OpenTasker",
-    "url": "https://github.com/SysAdminDoc/OpenTasker",
-    "description": "Local-first, open-source Tasker alternative with readable rules and honest permission gates; privileged actions run through a Shizuku AIDL user service."
-  },
-  {
     "name": "PhoneProfilesPlus",
     "category": "Automation",
     "github": "henrichg/PhoneProfilesPlus",
@@ -523,6 +523,13 @@
     "github": "lukeaschenbrenner/TxtNet-Browser",
     "url": "https://github.com/lukeaschenbrenner/TxtNet-Browser",
     "description": "An app that lets you browse the web over SMS"
+  },
+  {
+    "name": "Voice SIP Agent",
+    "category": "Communication",
+    "github": "sparkcyf/android-voice-sip-agent",
+    "url": "https://github.com/sparkcyf/android-voice-sip-agent",
+    "description": "Turns an Android phone into a cellular-to-SIP gateway: bridges incoming and outgoing calls and their audio to a SIP account or PBX through Shizuku, without root"
   },
   {
     "name": "Adaptive-Theme",
@@ -1498,6 +1505,13 @@
     "description": "An app that allows you to sync your Stardew Valley saves across multiple devices"
   },
   {
+    "name": "FramePulse",
+    "category": "Games",
+    "github": "hinaaaq/FramePulse",
+    "url": "https://github.com/hinaaaq/FramePulse",
+    "description": "Non-root real-time FPS monitor, floating HUD, and benchmark recorder using Shizuku."
+  },
+  {
     "name": "lac-tool",
     "category": "Games",
     "github": "aliernfrog/lac-tool",
@@ -1566,6 +1580,13 @@
     "github": "Shio2077/ShinGen#genshin-impact-auto-conversation-clicker-on-android",
     "url": "https://github.com/Shio2077/ShinGen#genshin-impact-auto-conversation-clicker-on-android",
     "description": "Genshin Impact Auto-Conversation Clicker"
+  },
+  {
+    "name": "SolarLanDroid",
+    "category": "Games",
+    "github": "Team-SolarEngine/solarlandroid",
+    "url": "https://github.com/Team-SolarEngine/solarlandroid",
+    "description": "FNF mod launcher for Android based on Solar Launcher. Manage mods, GameBanana deeplinks, and Material You UI; uses Shizuku for file access on Android 11+."
   },
   {
     "name": "stalker",
@@ -1825,6 +1846,13 @@
     "github": "",
     "url": "https://f-droid.org/packages/com.aefyr.sai.fdroid/",
     "description": "Android split APKs installer `GPL-3.0` [(Source code)](https://github.com/Aefyr/SAI)"
+  },
+  {
+    "name": "Shell Installer",
+    "category": "Installer & app stores",
+    "github": "MoshEZeeD/Sh311Installer",
+    "url": "https://github.com/MoshEZeeD/Sh311Installer",
+    "description": "Install APKs and split bundles with shell privileges via Shizuku, on-device Wireless ADB or root; installer-identity spoofing, security scan and ad neuter"
   },
   {
     "name": "ShizuCoreFetch",
@@ -2352,6 +2380,13 @@
     "description": "Open source app to visually change battery data via Shizuku"
   },
   {
+    "name": "BatteryWatch",
+    "category": "Power management",
+    "github": "FoxSoftware-code/BatteryWatch",
+    "url": "https://github.com/FoxSoftware-code/BatteryWatch",
+    "description": "Shows what drains your battery from batterystats, monitors charging (rate, capacity, overheating) and applies reversible fixes; with Shizuku it restricts and force-stops apps directly. No internet permission."
+  },
+  {
     "name": "DozeTap",
     "category": "Power management",
     "github": "dhruvanbhalara/DozeTap",
@@ -2392,6 +2427,13 @@
     "github": "WuDi-ZhanShen/ScreenOff",
     "url": "https://github.com/WuDi-ZhanShen/ScreenOff",
     "description": "Turn off your Android's screen without entering standby/sleep mode"
+  },
+  {
+    "name": "ShizuPulse",
+    "category": "Power management",
+    "github": "aianime0012-coder/shizupulse",
+    "url": "https://github.com/aianime0012-coder/shizupulse",
+    "description": "Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls."
   },
   {
     "name": "sleep-timer",
@@ -3416,6 +3458,13 @@
     "description": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build."
   },
   {
+    "name": "Jiumi",
+    "category": "Discovered via GitHub search",
+    "github": "ybblab/Jiumi",
+    "url": "https://github.com/ybblab/Jiumi",
+    "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required."
+  },
+  {
     "name": "Awesome-Android-TV-FOSS-Apps",
     "category": "Discovered via GitHub search",
     "github": "Generator/Awesome-Android-TV-FOSS-Apps",
@@ -3430,13 +3479,6 @@
     "description": "Use Samsung Galaxy SmartTags on any Android device"
   },
   {
-    "name": "AxManager",
-    "category": "Discovered via GitHub search",
-    "github": "fahrez182/AxManager",
-    "url": "https://github.com/fahrez182/AxManager",
-    "description": "AxManager is an Android application designed to provide deeper control over apps and the system."
-  },
-  {
     "name": "curbox-android",
     "category": "Discovered via GitHub search",
     "github": "curbox-app/curbox-android",
@@ -3444,17 +3486,17 @@
     "description": "Free Open Source App & Website Blocker"
   },
   {
+    "name": "AxManager",
+    "category": "Discovered via GitHub search",
+    "github": "fahrez182/AxManager",
+    "url": "https://github.com/fahrez182/AxManager",
+    "description": "AxManager is an Android application designed to provide deeper control over apps and the system."
+  },
+  {
     "name": "android-wifi-pojie",
     "category": "Discovered via GitHub search",
     "github": "bszapp/android-wifi-pojie",
     "url": "https://github.com/bszapp/android-wifi-pojie",
     "description": "Android使用密码本暴力破解wifi密码工具"
-  },
-  {
-    "name": "Jiumi",
-    "category": "Discovered via GitHub search",
-    "github": "ybblab/Jiumi",
-    "url": "https://github.com/ybblab/Jiumi",
-    "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required."
   }
 ]
