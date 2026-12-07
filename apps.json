@@ -287,6 +287,13 @@
     "description": "Streams Android system audio to AirPlay 1/2 speakers; optional Shizuku mode provides silent-phone capture via AudioPolicy loopback and removes capture prompts."
   },
   {
+    "name": "Codecobo",
+    "category": "Audio",
+    "github": "myuverr/codecobo",
+    "url": "https://github.com/myuverr/codecobo",
+    "description": "Customize Bluetooth audio codecs, sample rates, bit depths, channel modes, and LDAC/LHDC quality settings. Save and automatically restore per-device configurations on reconnect, using Shizuku for silent device association."
+  },
+  {
     "name": "Echora",
     "category": "Audio",
     "github": "ilbebino08/Echora",
@@ -320,6 +327,13 @@
     "github": "",
     "url": "https://play.google.com/store/apps/details?id=me.timschneeberger.rootlessjamesdsp",
     "description": "An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices `GPL-3.0` [(Source code)](https://github.com/timschneeb/RootlessJamesDSP)"
+  },
+  {
+    "name": "Separate App Sound",
+    "category": "Audio",
+    "github": "Ziadzero0/SeparateAppSound",
+    "url": "https://github.com/Ziadzero0/SeparateAppSound",
+    "description": "Route selected apps to Bluetooth, AUX, or USB audio while keeping other apps on the phone speaker, with Phone First mode, per-app volume, and Quick Switcher."
   },
   {
     "name": "SplitAudio",
@@ -1391,6 +1405,13 @@
     "github": "GokulSB/RippleFiles-FileManager",
     "url": "https://github.com/GokulSB/RippleFiles-FileManager",
     "description": "Expressive Material file manager with local and cloud storage plus Shizuku-gated Android/data access."
+  },
+  {
+    "name": "Root Files",
+    "category": "File management",
+    "github": "revdfdev/RootFiles",
+    "url": "https://github.com/revdfdev/RootFiles",
+    "description": "Tabbed file manager with root and Shizuku access, archives, network shares and custom themes"
   },
   {
     "name": "ROSE",
@@ -2555,6 +2576,13 @@
     "description": "Intercepts unwanted ad redirects and deep links to prompt before opening external apps, terminating redirected processes with Shizuku"
   },
   {
+    "name": "TempDeGoogle",
+    "category": "Privacy",
+    "github": "aianime0012-coder/TempDeGoogle",
+    "url": "https://github.com/aianime0012-coder/TempDeGoogle",
+    "description": "Reversible Graphene-style privacy sandbox: freezes Google packages via Shizuku, blocks Google/telemetry traffic with a local VPN firewall, inspects app trackers, and isolates apps in a Work Profile"
+  },
+  {
     "name": "Blink",
     "category": "Productivity",
     "github": "character-flat/Blink",
@@ -3360,11 +3388,11 @@
     "description": "A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy."
   },
   {
-    "name": "awesome-shizuku",
+    "name": "ytdlnis",
     "category": "Discovered via GitHub search",
-    "github": "timschneeb/awesome-shizuku",
-    "url": "https://github.com/timschneeb/awesome-shizuku",
-    "description": "Curated list of awesome Android apps making use of Shizuku"
+    "github": "deniscerri/ytdlnis",
+    "url": "https://github.com/deniscerri/ytdlnis",
+    "description": "Full-featured audio/video downloader for Android using yt-dlp"
   },
   {
     "name": "morphe-manager",
@@ -3372,6 +3400,13 @@
     "github": "MorpheApp/morphe-manager",
     "url": "https://github.com/MorpheApp/morphe-manager",
     "description": "Morphe app patcher for Android"
+  },
+  {
+    "name": "awesome-shizuku",
+    "category": "Discovered via GitHub search",
+    "github": "timschneeb/awesome-shizuku",
+    "url": "https://github.com/timschneeb/awesome-shizuku",
+    "description": "Curated list of awesome Android apps making use of Shizuku"
   },
   {
     "name": "universal-android-debloater-next-generation",
@@ -3451,18 +3486,18 @@
     "description": "A local ADB shell for Android!"
   },
   {
-    "name": "Inure",
-    "category": "Discovered via GitHub search",
-    "github": "Hamza417/Inure",
-    "url": "https://github.com/Hamza417/Inure",
-    "description": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build."
-  },
-  {
     "name": "Jiumi",
     "category": "Discovered via GitHub search",
     "github": "ybblab/Jiumi",
     "url": "https://github.com/ybblab/Jiumi",
     "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required."
+  },
+  {
+    "name": "Inure",
+    "category": "Discovered via GitHub search",
+    "github": "Hamza417/Inure",
+    "url": "https://github.com/Hamza417/Inure",
+    "description": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build."
   },
   {
     "name": "Awesome-Android-TV-FOSS-Apps",
